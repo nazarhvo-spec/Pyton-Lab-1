@@ -15,7 +15,7 @@ class Product:
         self.price = price
         self.__quantity = quantity  # Інкапсуляція залишку
 
-    @property
+    
     def quantity(self):
         return self.__quantity
 
